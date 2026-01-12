@@ -1,6 +1,6 @@
 # Micro-Feedback / Moodboard
 
-Purwarupa aplikasi web dinamis untuk tugas UAS: pengunjung mengirim micro-feedback (rating, emoji mood, komentar singkat). Data disimpan di MySQL, diproses PHP (CRUD), dan ditampilkan pada halaman publik serta halaman admin (agregat + chart).
+Web dinamis untuk tugas UAS: pengunjung mengirim micro-feedback (rating, emoji mood, komentar singkat). Data disimpan di MySQL, diproses PHP (CRUD), dan ditampilkan pada halaman publik serta halaman admin (agregat + chart).
 
 ## Fitur
 
@@ -48,7 +48,7 @@ Purwarupa aplikasi web dinamis untuk tugas UAS: pengunjung mengirim micro-feedba
      - `http://localhost:8000/index.php`
      - `http://localhost:8000/admin.php`
 
-## Catatan Keamanan (Scope UAS)
+## Catatan
 
 - Prepared statements (PDO) untuk query yang punya input
 - Sanitasi input: `trim`, `filter_input`, validasi range
